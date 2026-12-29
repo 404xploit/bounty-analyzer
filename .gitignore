@@ -1,0 +1,11 @@
+/bounty-analyzer
+/bin/
+/dist/
+/coverage.out
+/coverage.html
+*.test
+*.out
+.env
+.env.*
+!.env.example
+.DS_Store
